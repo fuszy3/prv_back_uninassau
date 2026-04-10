@@ -41,7 +41,6 @@ No arquivo, responda as perguntas mantendo a numeração.
 7. Explique a diferença entre branch de origem e branch de destino em um PR.
 8. O que acontece se duas pessoas alterarem a mesma linha de um arquivo em branches diferentes?
 9. Para que serve o arquivo `.gitignore`?
-10. Qual é a função do `README.md` em um projeto?
 
 ## Fluxo esperado (resumo)
 1. Atualizar branch local `develop`.
